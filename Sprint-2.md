@@ -10,6 +10,7 @@
 
 ## ???
 
-## ??? (Scrum Master)
+## David (Scrum Master)
+Hard to find timeslot that fits everyone 
 
 ## Overall team

@@ -7,7 +7,8 @@ Furthermore, I'm stuck to figure out how to mock auth to test it, so it will shi
 I have been working on creating two screens: the "Create a habit" screen and the "Display habits" screen. While working on the "Create a habit" screen, I faced some difficulties due to my inexperience using jetpack compose. Additionally, I had issues with testing because the emulator on the cloud uses a small screen, and sometimes it requires scrolling to interact with items. As for the "Display habits" screen, it was relatively straightforward, but I faced some problems with testing, it looks like some of the habits from the bottom are not being found.
 ## ???
 
-## ???
+## Jorge
+I have worked on the main layout of the app this sprint. During the first week I had a less code-heavy task which was to create a mock prototype to illustrate the different functionalities and screens we want the app to have. It was useful to discuss future tasks and development with the rest of the team. After that, it was a matter of translating the overall scheme to Android Studio, a task that took more time than expected considering the abnormalities of combining a Drawer and a BottomNavigationView. In any case, I managed to complete it on time. It was unfortunate that since it was such a big change, a lot of the team's tasks had to be reformatted to the new scheme; but I informed the team ahead of time so they could make the necessary changes to their tasks. I also managed to update our navigation tests to the new app structure which I think is good. Finally, I was able to help a teammate who was stuck with CI issues and we could resolve it quickly, which was great.
 
 ## ???
 

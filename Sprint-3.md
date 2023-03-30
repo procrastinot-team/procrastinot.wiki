@@ -10,7 +10,7 @@ TBC
 TBC
 
 ## Jorge (Scrum Master)
-TBC
+This sprint has been productive for me, despite the fact that a lot of other deadlines came up with unfortunate timing. I worked on two independent tasks which will serve as building blocks for future big features in the app, I hope. I had some issues with the CI system, but was able to solve them as well. This sprint I managed to stay in time for the most part, although some revisions and testing always fall out of the estimation. Still, I might try to implement a single, larger feature along the two weeks instead of multiple smaller blocks, now the app is well underway.
 
 ## Anirudhh
 TBC
@@ -19,4 +19,4 @@ TBC
 TBC
 
 ## Overall team
-TBC
+It was quite difficult to organize ourselves during the first half of the sprint, and therefore had to work harder during the second week. Because of this, we ended up maintaining the current reviewer roster, but have planned to update for the upcoming sprint. Overall, aside from the difficulties of trying to master and adapt to a new framework, the app development is progressing, even under difficult circumstances schedule-wise. All of us are really trying to do our best, and we have gone overtime as needed for the sake of the team. Hopefully for subsequent sprints we become more adapted to the workflow and stay inside the estimates as much as possible.

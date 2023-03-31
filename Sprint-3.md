@@ -1,7 +1,7 @@
 # Summary for sprint 3
 
 ## Enrico
-During this sprint, I took care of three different tasks. 
+During this sprint, I took care of three different tasks.
 First, testing authentication was harder than planned as I immediately encountered a bug in testing the Toast messages being displayed when having errors in the authentication process (roughly 8h, though I signed only 6 to be the fairest possible).
 Second, I moved on to display user's based values in the Profile view. There, the first part was straightforward but then, I started implementing the display of the list of habits and the real struggle started. In total, this task took me more than 5 hours and I really couldn't understand how to finish it and I will during the next sprint as it's way more complicated than planned.
 Last, I set the storing of habits based on users and stored the users on registration. This was simpler, had just a small bug having to update the db with string uids, as Firebase Auth provides with such uids, but I could figure it out pretty fine. Unfortunately, I was nearly out of time before starting so in the end I couldn't test any further, though the process is already partially tested by the activities where I added code.

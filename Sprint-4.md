@@ -1,7 +1,7 @@
 # Summary for sprint 3
 
 ## Enrico
-
+During this sprint, I implemented the displaying of the habits list on the profile view. Implementing it was a struggle, in particular when coming to testing I spent a day on it and couldn't figure it out, due to  Then I moved on to add the name on the registration with email, and then display it in the profile view. There, everything was fine. Finally, I added the edit mode to modify the user's name and email (and in the future the profile picture, which I'll implement during the next sprint). There, everything is fine, though I have a problem to be solved with testing related to anything that I'll have to discuss with the team as it got me stuck as I couldn't find a way to mock the FirebaseAuth class and it's essential to mock user behavior in the ProfileActivity.
 
 ## Mateo
 

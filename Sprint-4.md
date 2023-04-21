@@ -1,9 +1,9 @@
-# Summary for sprint 3
+# Summary for sprint 4
 
 ## Enrico
 During this sprint, I implemented the displaying of the habits list on the profile view. Implementing it was a struggle, in particular when coming to testing I spent a day on it and couldn't figure it out, due to  Then I moved on to add the name on the registration with email, and then display it in the profile view. There, everything was fine. Finally, I added the edit mode to modify the user's name and email (and in the future the profile picture, which I'll implement during the next sprint). There, everything is fine, though I have a problem to be solved with testing related to anything that I'll have to discuss with the team as it got me stuck as I couldn't find a way to mock the FirebaseAuth class and it's essential to mock user behavior in the ProfileActivity.
 
-## Mateo
+## Mateo (Scrum Master)
 
 In this sprint I worked on fixing several bugs from the weekly calendar view and from displaying habit images from firebase in the today screen. The work with the weekly calendar view is awful, taking into account that it is a third party library, it doesn't have much support for a lot of things, and it is very difficult ( or rather ) impossible to test, when I fixed the bugs the tests stopped working, and I had to comment them because it was just not worth it to spend so much time on that. In regards to getting images from firebase, I had to create some temporary classes that allow you to upload pictures to firebase, I had to change also the habit structure data to include an 'id', that had to be used in the habit image data structure, so we know what habit is linked to an image. The tests for the today screen were updated to ensure that the images displayed are correct, and i added more test cases to ensure that everything works fine.
 
@@ -19,7 +19,6 @@ This sprint I implemented a core component of the social part of the app. Althou
 ## Anirudhh
 Connected the Search Activity to the Firebase "/usernames" path in Firebase Database, so now instead of using hardcoded values it retrieves information from the database. I removed the upload image activity classes, since this was no longer used. However, the tests failed after this (although locally running the tests did not fail), tried debugging but was unable to find the root cause. Repushing fixed this for some reason, but 2 hours time wasted trying to fix this. I spend the rest of my time trying to code a getHabits function (to replace the getHardcodedHabits function, however had difficulty retrieving a list as the list returned was always empty (before the habits could be retrieved from Firebase). Tried to use Future but this froze the app. Tried to implement callbacks but wasn't able to get this working and this would complicate the existing activities. These past 2 weeks have also been very tough as I had a bad accident and fractured my left ankle and sprained the right, so was completely bedridden :// It meant I fell behind with all my work and wasn't able to do as much as I'd hoped this weekend.
 
-## Mateo (Scrum Master)
-The team worked well, the only problem is that we start working on the project the last days of the sprint presentation so there is a lot of mess with conflicts, however we were able to surpass them.
 
 ## Overall team
+The team worked well, the only problem is that we start working on the project the last days of the sprint presentation so there is a lot of mess with conflicts, however we were able to surpass them. For next sprints, we should try to work on a consistent manner so we don't have that many problems.

@@ -2,6 +2,8 @@
 
 ## Enrico (Scrum Master)
 
+During this sprint, I implemented the profile picture displayed on the Profile View. To do this, I could work without any problem initially, but for some reason, apparently, when the work was nearly done, I encountered a problem with the branch not working and after deleting and recreating it I could finally push everything. Thus, the time was over before I could get to the testing, but I worked on some of it and planned it for next spring as the coverage is now a real issue for the project. 
+
 ## Mateo 
 
 ## Mak Fazlic

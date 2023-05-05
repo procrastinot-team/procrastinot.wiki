@@ -20,3 +20,4 @@ I was focusing a lot on improving the maintainability and the testability of the
 
 ## Overall team
 
+The team worked well, we're now starting to focus on testing which is now slowly improving. We need to keep more attention on it as it can be a huge problem. But overall, we keep working properly and the project is coming along

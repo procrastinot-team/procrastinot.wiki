@@ -7,7 +7,7 @@ During this sprint, I implemented the profile picture displayed on the Profile V
 ## Mateo 
 
 ## Mak Fazlic
-Overall 
+Overall this sprint went very well, I had some issues here and there, but they were sorted out easily. I also managed to stay on track when it comes to time, and 2 tasks of 8h estimation, I completed in around 8h each. Another think is that I asked if I can switch the task for the second half of the sprint in our last meeting. I decided not to go with this and continued working on my planned task for this sprint. There were no major blockers and I am satisfied with the sprint. I did some extra reviewing for David this sprint, but I do not mind since it was usefull for me to learn from his code (I worked in the same activity).
 
 ## Jorge
 I have been terribly busy these last two weeks but somehow I managed to complete both tasks before the sprint meeting, including testing, although the coverage didn't improve and I spent too much time on it (compared to the estimation). Most of it was due to having to learn how some things along the way by trial and error, but it will definitely help for future sprints where I hope to be more efficient. One of the core parts of the app, the offline functionality is almost complete, save for some features that do not exist in the app itself yet. I am still worried about the coverage, although I am fairly sure it has to do with previous tasks not having enough tests / having tests at all, which should be easy to fix if we work together on it.

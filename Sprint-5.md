@@ -14,6 +14,7 @@ I have been terribly busy these last two weeks but somehow I managed to complete
 ## Anirudhh
 
 ## David
+I was focusing a lot on improving the maintainability and the testability of the username feature, but somehow the activity coverage was not being recognized on Code climate. It was saying that it has around 20% coverage and the lines are not covered, but there are tests covering them. I almost spent a lot of time trying to figure out how the test activity when it has extra and when it hasn't, for example, initiate the activity in the test without extra, and later somehow recreate the activity with extra to cover the other scenarios, but I was not able to do it. Other than that I also implement the updating of username from the profile activity.
 
 ## Overall team
 

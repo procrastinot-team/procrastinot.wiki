@@ -3,6 +3,9 @@
 ## Mak Fazlic (Scrum Master)
 For me the sprint was good overall, we were discussing a lot in the group we have coordinated the destabilization sprint correctly. The problem I had was testing the camera, I succeeded in the end but when trying to merge i get -0,4 difference in test coverage and I can not merge. I am not sure what to do in this case. I will bring it up during the Stand-up this Friday to see how I can resolve this. Other then that we made a great progress and I will present the work on Friday.
 
+## Mateo
+This sprint I implemented two tasks. One of them was to remember the login and register credentials just after the user has logged/registered in, and the other was to implement the notifications so they show when a habit is about to end. This sprint I had some troubles with android studio when I pulled from the master branch, android studio would tell me that it couldn't install the app, and I lost some time with that, after that I got some troubles with some tests that suddenly stopped working and it also consumed time, apart from that the sprint went okay.
+
 ## David
 After successfully coordinating the destabilization sprint issues, I found an interesting design on Dribble which I successfully replicated. The problems started when I tried to refactor the ProfileActivity, it had the worst maintainability and it was very hard to read and navigate. It took me longer than I expected and later I am having a lot of problems with the CI, for some reason the tests are failing saying that some views are not visible, but they are passing when I run them locally on my laptop.
 

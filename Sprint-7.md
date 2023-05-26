@@ -10,5 +10,6 @@ Finished the destabilisation tasks which I was unable to do previously because o
 ## Jorge
 
 ## David
+I finished the task that I started the last sprint, refactoring and improving the maintainability of Profile Activity, and tested everything that was possible to test. I was very surprised when I found out during the evening that we are still at 73% and nobody was trying to implement it further, so I spend the whole night attempting to increase as much as possible. I successfully added the Firebase emulator which helped me to increase the coverage further for the Firebase implementation code.
 
 ## Enrico
